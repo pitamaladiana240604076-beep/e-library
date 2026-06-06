@@ -74,7 +74,8 @@ new class extends Component
                                     <flux:menu.separator />
 
                                     {{-- <flux:menu.item variant="danger" icon="trash" wire:click="$dispatch('confirm-delete', id: $category->id)">Delete</flux:menu.item> --}}
-                                    <flux:menu.item variant="danger" icon="trash" wire:click="$dispatch('confirm-delete', {id: {{ $category->id }}})">Delete</flux:menu.item>
+                                    <flux:menu.item variant="danger" icon="trash" wire:click="$dispatch('confirm-delete', 
+                                    {id: {{ $category->id }}})">Delete</flux:menu.item>
                                 </flux:menu>
                             </flux:dropdown>
                         </flux:table.cell>
